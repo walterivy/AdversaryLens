@@ -1,10 +1,10 @@
-﻿# MalwareHunter-DFIR
+﻿# AdversaryLens
 
 ### Malware Analysis | Exploitation Analysis | Offensive Security Research
 
 ## Project Overview
 
-MalwareHunter-DFIR is a Python-based cybersecurity research
+AdversaryLens is a Python-based cybersecurity research
 framework focused on malware investigations, digital forensics,
 adversary behavior analysis, and security control validation.
 
@@ -90,8 +90,8 @@ Automated Investigation Reports
 ## Installation
 
 ```bash
-git clone https://github.com/walterivy/MalwareHunter-DFIR_updated.git
-cd MalwareHunter-DFIR_updated
+git clone https://github.com/walterivy/AdversaryLens.git
+cd AdversaryLens
 python build_dfir.py
 ```
 
@@ -193,3 +193,4 @@ Research Interests:
 ## License
 
 MIT License
+
