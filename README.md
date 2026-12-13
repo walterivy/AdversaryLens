@@ -96,8 +96,9 @@ and academic research.
 
 Walter Ivy
 
-Cybersecurity Practitioner | Cyber Operations PhD Student
+Cybersecurity Researcher | Malware Analysis & Reverse Engineering | PhD Student in Cyber Operations
 
 ## License
 
 MIT License
+
