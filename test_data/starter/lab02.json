@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "location": "normal"
+  },
+  {
+    "id": "review",
+    "location": "user-writable"
+  }
+]

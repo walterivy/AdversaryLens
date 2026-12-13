@@ -1,0 +1,100 @@
+﻿[
+  {
+    "lab": 1,
+    "id": "review",
+    "field": "sha256",
+    "value": "missing",
+    "status": "review"
+  },
+  {
+    "lab": 2,
+    "id": "review",
+    "field": "location",
+    "value": "user-writable",
+    "status": "review"
+  },
+  {
+    "lab": 3,
+    "id": "review",
+    "field": "signature",
+    "value": "unsigned",
+    "status": "review"
+  },
+  {
+    "lab": 4,
+    "id": "review",
+    "field": "execution",
+    "value": "unexpected",
+    "status": "review"
+  },
+  {
+    "lab": 5,
+    "id": "review",
+    "field": "change",
+    "value": "unexpected",
+    "status": "review"
+  },
+  {
+    "lab": 6,
+    "id": "review",
+    "field": "parse_status",
+    "value": "error",
+    "status": "review"
+  },
+  {
+    "lab": 7,
+    "id": "review",
+    "field": "destination",
+    "value": "unrecognized",
+    "status": "review"
+  },
+  {
+    "lab": 8,
+    "id": "review",
+    "field": "timeline",
+    "value": "conflict",
+    "status": "review"
+  },
+  {
+    "lab": 9,
+    "id": "review",
+    "field": "verdict",
+    "value": "suspicious",
+    "status": "review"
+  },
+  {
+    "lab": 10,
+    "id": "review",
+    "field": "similarity",
+    "value": "high",
+    "status": "review"
+  },
+  {
+    "lab": 11,
+    "id": "review",
+    "field": "subscription",
+    "value": "unexpected",
+    "status": "review"
+  },
+  {
+    "lab": 12,
+    "id": "review",
+    "field": "alert",
+    "value": "credential-access",
+    "status": "review"
+  },
+  {
+    "lab": 13,
+    "id": "review",
+    "field": "service",
+    "value": "unexpected",
+    "status": "review"
+  },
+  {
+    "lab": 14,
+    "id": "review",
+    "field": "task",
+    "value": "unexpected",
+    "status": "review"
+  }
+]

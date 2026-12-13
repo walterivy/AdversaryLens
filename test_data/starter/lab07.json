@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "destination": "normal"
+  },
+  {
+    "id": "review",
+    "destination": "unrecognized"
+  }
+]

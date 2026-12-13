@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "timeline": "normal"
+  },
+  {
+    "id": "review",
+    "timeline": "conflict"
+  }
+]

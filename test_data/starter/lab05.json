@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "change": "normal"
+  },
+  {
+    "id": "review",
+    "change": "unexpected"
+  }
+]

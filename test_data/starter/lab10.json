@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "similarity": "normal"
+  },
+  {
+    "id": "review",
+    "similarity": "high"
+  }
+]

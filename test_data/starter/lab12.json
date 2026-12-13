@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "alert": "normal"
+  },
+  {
+    "id": "review",
+    "alert": "credential-access"
+  }
+]

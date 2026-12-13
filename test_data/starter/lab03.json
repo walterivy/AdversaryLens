@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "signature": "normal"
+  },
+  {
+    "id": "review",
+    "signature": "unsigned"
+  }
+]

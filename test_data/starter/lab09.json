@@ -1,0 +1,10 @@
+[
+  {
+    "id": "baseline",
+    "verdict": "normal"
+  },
+  {
+    "id": "review",
+    "verdict": "suspicious"
+  }
+]
